@@ -1,4 +1,4 @@
-#FreeSWITCH Exporter for Prometheus
+# FreeSWITCH Exporter for Prometheus
 
 ## Getting Started
 
