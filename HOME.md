@@ -1,3 +1,5 @@
+#FreeSWITCH Exporter for Prometheus
+
 ## Getting Started
 
 Pre-built static binaries are available in [releases](https://github.com/mroject/freeswitch_exporter/releases).
